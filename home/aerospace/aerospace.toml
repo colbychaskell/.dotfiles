@@ -218,3 +218,7 @@ automatically-unhide-macos-hidden-apps = true
 [[on-window-detected]]
     if.app-id = 'app.zen.browser'
     run = ['move-node-to-workspace Z --focus-follows-window']
+
+[[on-window-detected]]
+    if.app-id = 'com.apple.Passwords'
+    run = ['layout floating']
