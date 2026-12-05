@@ -1,9 +1,11 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
+  imports = [
+    ../home/aws-agent-toolkit
+  ];
+
   programs.git.settings.user.email = "chaskell35@gmail.com";
 
-  home.packages = with pkgs; [
-    claude-code
-  ];
+  programs.claude-code.enable = true;
 }

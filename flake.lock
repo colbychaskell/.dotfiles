@@ -1,5 +1,21 @@
 {
   "nodes": {
+    "aws-agent-toolkit": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795817193,
+        "narHash": "sha256-eABaLsh3C8J1DAMW4wvVQH5MnGygJXs/PBOIzweGJak=",
+        "owner": "aws",
+        "repo": "agent-toolkit-for-aws",
+        "rev": "e0f24ff1c20c12bdbdb5e92beb8a17dbd0dff872",
+        "type": "github"
+      },
+      "original": {
+        "owner": "aws",
+        "repo": "agent-toolkit-for-aws",
+        "type": "github"
+      }
+    },
     "brew-src": {
       "flake": false,
       "locked": {
@@ -94,6 +110,7 @@
     },
     "root": {
       "inputs": {
+        "aws-agent-toolkit": "aws-agent-toolkit",
         "home-manager": "home-manager",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",

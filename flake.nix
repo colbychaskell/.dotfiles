@@ -12,6 +12,10 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    aws-agent-toolkit = {
+      url = "github:aws/agent-toolkit-for-aws";
+      flake = false;
+    };
   };
 
   outputs =
@@ -20,6 +24,7 @@
       nix-darwin,
       nix-homebrew,
       home-manager,
+      aws-agent-toolkit,
       ...
     }:
     let
@@ -39,7 +44,7 @@
 	    home-manager.backupFileExtension = "backup";
 
             home-manager.extraSpecialArgs = {
-              inherit username;
+              inherit username aws-agent-toolkit;
               homeDirectory = "/Users/${username}";
             };
             home-manager.users.${username}.imports = [
@@ -63,7 +68,7 @@
             ./hosts/personal.nix
           ];
           extraSpecialArgs = {
-            inherit username;
+            inherit username aws-agent-toolkit;
             homeDirectory = "/home/${username}";
           };
         };
@@ -78,7 +83,7 @@
             ./hosts/personal.nix
           ];
           extraSpecialArgs = {
-            inherit username;
+            inherit username aws-agent-toolkit;
             homeDirectory = "/home/${username}";
           };
         };

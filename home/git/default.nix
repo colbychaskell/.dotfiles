@@ -31,4 +31,9 @@
       difftool."nvimdiff".cmd = ''nvim -d "$LOCAL" "$REMOTE"'';
     };
   };
+
+  programs.gh = {
+    enable = true;
+    settings.git_protocol = "ssh";
+  };
 }
