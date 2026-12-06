@@ -222,3 +222,7 @@ automatically-unhide-macos-hidden-apps = true
 [[on-window-detected]]
     if.app-id = 'com.apple.Passwords'
     run = ['layout floating']
+
+[[on-window-detected]]
+    if.app-id = 'com.apple.MobileSMS'
+    run = ['layout floating']
