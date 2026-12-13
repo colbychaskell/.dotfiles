@@ -20,6 +20,10 @@
       dot = "cd $DOTFILES";
       lastmod = ''find . -type f -not -path "*/\.*" -exec ls -lrt {} +'';
       "in" = ''cd $ZETTELKASTEN/0\ Inbox/'';
+      # Debug aliases
+      "pstack" = "pstack";
+      "pstack-llama" = ''pstack $(pgrep llama-server) 2>/dev/null || echo "No llama-server process found'';
+      "llama-threads" = ''pstack $(pgrep llama-server) 2>/dev/null | grep -v "^$" || echo "No llama-server process found'';
     };
     sessionVariables = {
       VISUAL = "nvim";
@@ -32,10 +36,16 @@
       ZETTELKASTEN = "$HOME/Zettelkasten";
       GOBIN = "$HOME/.local/bin";
       VCPKG_ROOT = "$HOME/vcpkg";
+      # Debug tools (pstack via binutils, gdb)
+      BINUTILS_PATH = "/opt/homebrew/opt/binutils/bin";
+      GDB_PATH = "/opt/homebrew/bin";
       MANPAGER = "nvim +Man!";
     };
     initContent = ''
       zstyle ':completion:*' menu select
+
+      # Add debug tools to PATH
+      export PATH="$BINUTILS_PATH:$GDB_PATH:$PATH"
 
       if [ -n "$SSH_CONNECTION" ] && [ -z "$TMUX" ]; then
         # Link active ssh auth sock to static path

@@ -73,6 +73,9 @@ vim.opt.splitbelow = true
 vim.opt.list = true
 vim.opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
 
+-- Hide the `~` markers on lines past the end of the buffer
+vim.opt.fillchars = { eob = " " }
+
 -- Preview substitutions live, as you type!
 vim.opt.inccommand = "split"
 

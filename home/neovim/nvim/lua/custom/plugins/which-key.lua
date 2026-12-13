@@ -9,7 +9,7 @@ return {
     require("which-key").add({
       { "<leader>a", group = "[A]I" },
       { "<leader>c", group = "[C]ode" },
-      { "<leader>d", group = "[D]ocument" },
+      { "<leader>d", group = "[D]iff" },
       { "<leader>r", group = "[R]ename" },
       { "<leader>s", group = "[S]earch" },
       { "<leader>w", group = "[W]orkspace" },

@@ -20,8 +20,26 @@ return {
     dashboard = {
       enabled = true,
     },
+    lazygit = {
+      enabled = true,
+      configure = true, -- sets the nvim-remote preset and syncs the theme
+      config = {
+        -- Open files from lazygit in the window it was launched from, not a new tab
+        os = {
+          edit = require("custom.utils.lazygit").edit_command(),
+          editAtLine = require("custom.utils.lazygit").edit_command({ at_line = true }),
+        },
+      },
+    },
   },
   keys = {
+    {
+      "<leader>gg",
+      function()
+        require("custom.utils.lazygit").open()
+      end,
+      desc = "Lazygit",
+    },
     -- Top Pickers & Explorer
     {
       "<leader><space>",

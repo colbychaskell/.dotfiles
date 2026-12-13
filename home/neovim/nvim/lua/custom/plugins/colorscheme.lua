@@ -1,20 +1,36 @@
 -- Neovim theme
 return {
   {
-    "neanias/everforest-nvim",
+    "craftzdog/solarized-osaka.nvim",
     lazy = false,
     priority = 1000,
     opts = {
-      transparent_background_level = 1,
-      background = "medium", -- Options: "soft", "medium", "hard"
-      italics = true,
+      style = "vivid",
+      transparent = true,
     },
     config = function(_, opts)
-      require("everforest").setup(opts)
-      require("everforest").load()
+      require("solarized-osaka").setup(opts)
+      vim.cmd.colorscheme("solarized-osaka")
     end,
   },
 }
+
+-- Everforest config
+--
+-- return {
+--   "neanias/everforest-nvim",
+--   lazy = false,
+--   priority = 1000,
+--   opts = {
+--     transparent_background_level = 1,
+--     background = "medium", -- Options: "soft", "medium", "hard"
+--     italics = true,
+--   },
+--   config = function(_, opts)
+--     require("everforest").setup(opts)
+--     require("everforest").load()
+--   end,
+-- }
 
 -- TokyoNight config
 --

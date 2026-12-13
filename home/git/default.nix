@@ -2,8 +2,21 @@
 
 {
   home.packages = with pkgs; [
-    lazygit
+    delta
   ];
+
+  programs.lazygit = {
+    enable = true;
+    settings = {
+      gui.mouseEvents = false;
+      git = {
+        autoFetch = false;
+        diffRenderers = [
+          { command = ''delta --dark --syntax-theme="Solarized (dark)" --paging=never''; }
+        ];
+      };
+    };
+  };
 
   programs.git = {
     enable = true;

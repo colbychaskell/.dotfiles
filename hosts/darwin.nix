@@ -4,6 +4,7 @@
   imports = [
     ../home/aerospace
     ../home/ghostty
+    ../home/llama-cpp
     ../home/opencode
   ];
 

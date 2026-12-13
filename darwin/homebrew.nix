@@ -14,6 +14,7 @@
       "nikitabobko/tap/aerospace"
       "obsidian"
       "raycast"
+      "rex-app"
       "zen"
       "slack"
       "spotify"
