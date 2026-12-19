@@ -9,14 +9,14 @@
 
   homebrew = {
     enable = true;
-    taps = [ "nikitabobko/tap" ];
+    taps = [ "anomalyco/tap" ];
     casks = [
-      "nikitabobko/tap/aerospace"
       "obsidian"
       "raycast"
       "rex-app"
       "zen"
       "slack"
+      "anomalyco/tap/spaceman"
       "spotify"
       "whatsapp"
       "minecraft"

@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ../home/aerospace
+    ../home/spaceman
     ../home/ghostty
     ../home/llama-cpp
     ../home/opencode
