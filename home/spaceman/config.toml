@@ -1,2 +1,25 @@
 # See: https://anoma.ly/spaceman/llms-full.txt
 version = 1
+
+[[rules]]
+bundle_id = "com.mitchellh.ghostty"
+action = "route"
+workspace = "W"
+
+[[rules]]
+bundle_id = "com.superlogical.rex"
+action = "route"
+workspace = "W"
+
+[[rules]]
+bundle_id = "app.zen.browser"
+action = "route"
+workspace = "Z"
+
+[[rules]]
+bundle_id = "com.apple.Passwords"
+action = "float"
+
+[[rules]]
+bundle_id = "com.apple.MobileSMS"
+action = "float"
